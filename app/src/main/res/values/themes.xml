@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TimeLoggerV2" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="android:statusBarColor">@color/md_dark_background</item>
+        <item name="android:navigationBarColor">@color/md_dark_background</item>
+        <item name="android:windowBackground">@color/md_dark_background</item>
+    </style>
+
+    <style name="Widget.TimeLogger.ButtonLarge" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:backgroundTint">@color/md_primary</item>
+        <item name="android:textColor">@color/md_onPrimary</item>
+    </style>
+
+    <style name="Widget.TimeLogger.ButtonSmall" parent="Widget.MaterialComponents.Button">
+        <item name="android:padding">10dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:backgroundTint">@color/md_primary</item>
+        <item name="android:textColor">@color/md_onPrimary</item>
+    </style>
+</resources>
